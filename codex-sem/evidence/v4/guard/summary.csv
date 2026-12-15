@@ -1,0 +1,9 @@
+setting,method,hard,july,tp,n_pos,fp,n_neg,lost,added,removed_fp,added_fp
+paired,texture,9,26,82,121,4,231,0,0,0,0
+paired,nearer,9,26,82,121,4,231,0,0,0,0
+paired,lbp,5,5,33,121,4,231,51,2,4,4
+paired,agreement,4,4,31,121,0,231,51,0,4,0
+calendar,texture,11,49,70,71,53,136,0,0,0,0
+calendar,nearer,8,35,53,71,27,136,17,0,26,0
+calendar,lbp,5,6,19,71,5,136,51,0,49,1
+calendar,agreement,5,6,19,71,4,136,51,0,49,0
