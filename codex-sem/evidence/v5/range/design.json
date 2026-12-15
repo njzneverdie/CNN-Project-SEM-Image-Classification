@@ -1,0 +1,20 @@
+{
+  "inputs": {
+    "../results/manifest.csv": "23da75ce7c22467ba9061cbbed3c2301f62b2dfa1c429d8a42f5c56f36e39177",
+    "RANGE_PLAN.md": "2f37da7ca1905800f402c14aa731cb194481547c9fb6e9db364ef7469ab0a2a1",
+    "cases.csv": "2ece6d9c5f9eb185b954ac626a0667b27ef13c54aa8bce5ad70cf6fe890876ac",
+    "contrast.csv": "c42416d61920d782a4b2e10033fa2c877328f8149cb9c388791446309c55cc90",
+    "contrast.py": "bc6970a2218797d790e393916ac574245f39663b9268840355b54f166370b6e7",
+    "magnification.csv": "3f2d256babd168346456502dcfa3ca2f68619ce79c917412134179bc2448e05b",
+    "perturb.py": "aa451754f2e1568e59fd300099d7a47048e192e0264a98edcf0ecf0ec6e0e49b",
+    "pixels.csv": "67ede74ead96a272426f9ae4f4a33e9af0483979960498bd1abef4c281013fd6",
+    "range_score.py": "ca0a8392cd3f04d22694bc16b2aaec81a907af9f0d43a77d4c37c68b25346230",
+    "results/roles.csv": "fea1a0aeef6915337a354470d4d75eae17a2e155b01ee434a99fb0d854a07627"
+  },
+  "outputs": {
+    "days.csv": "b2999e3c7c90d01fec60cc08bacbe02870c06d76e0a09a47ca85115727142482",
+    "decisions.csv": "15c01e8d573e9ab8154eb50a12666e05c2503cbefba6953663b7984ea325013c",
+    "features.csv": "d149eb4e0f015585b8c0ec6e2ad206e8da5182bcb86de321f20ba348a9d2eefc",
+    "summary.csv": "7849b34b804e68c091f8bd1b90b775ecdba643091ff0ba9f0b48749a1f2aa5ef"
+  }
+}

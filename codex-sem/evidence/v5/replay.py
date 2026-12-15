@@ -76,7 +76,13 @@ def replay(args):
     run("figure.py", out, out/"comparison.png")
     print("Figure byte match on this platform", (out/"comparison.png").read_bytes() ==
           (HERE/"comparison.png").read_bytes(), flush=True)
-    if not args.skip_stress:
+    run("pixels.py", images, out/"pixels.csv")
+    total += compare(HERE/"pixels.csv", out/"pixels.csv")
+    run("range_score.py", images, out/"range")
+    total += compare(HERE/"range", out/"range")
+    if args.skip_stress:
+        run("check_range.py", images, out/"range")
+    else:
         cache = args.perturb or out/"perturb"
         if args.perturb is None:
             run("perturb.py", images, cache)
@@ -84,7 +90,12 @@ def replay(args):
         run("stability.py", base, pyramid, results, cache, out/"stability")
         run("check_stability.py", base, pyramid, results, cache, out/"stability", "--require-complete")
         total += compare(HERE/"stability", out/"stability")
-    print("Matched", total, "numerical exports.", "Perturbations omitted." if args.skip_stress else "Full run.")
+        run("check_range.py", images, out/"range", "--stress", out/"stability")
+        run("brightness.py", images, out/"stability", out/"brightness.csv")
+        total += compare(HERE/"brightness.csv", out/"brightness.csv")
+        run("stress_tables.py", out/"stability", out/"pixels.csv", out/"STRESS_TABLES.md")
+        total += compare(HERE/"STRESS_TABLES.md", out/"STRESS_TABLES.md")
+    print("Matched", total, "numerical exports.", "Neural network stress passes omitted." if args.skip_stress else "Full run.")
 
 
 if __name__ == "__main__":

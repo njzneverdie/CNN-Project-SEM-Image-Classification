@@ -28,7 +28,7 @@ python -B evidence/v5/replay.py sem_run/images sem_run/rebuild --skip-stress
 
 The runner starts with the frozen second-round and fourth-round encoders. It verifies all 472 JPEG entries and uses the 352 dated images for these comparisons. Its scale audit uses the fixed glyph dictionary from manual transcription. It does not independently infer unreadable instrument settings. No learned parameters are refit on later dates. The runner checks the numerical exports byte for byte. The plot may use a different system font. Exact feature hashes detect platform drift and can fail with a different CPU, library build or floating-point path. Do not remove a failed check to obtain a matching report.
 
-For the main study and the scale, chronological and day sensitivity analyses only, add `--skip-stress`. This skips the seven passes over the 207 later images. It still encodes 7,040 additional crops. The full version requires 30,429 more image views. Save space for local caches and expect the neural network steps to dominate CPU time.
+For the main study and the scale, chronological and day sensitivity analyses only, add `--skip-stress`. This skips seven additional neural network passes over the 207 later images. The lightweight grayscale diagnostic still measures every condition. It still encodes 7,040 additional crops. The full version requires 30,429 more image views. Save space for local caches and expect the neural network steps to dominate CPU time.
 
 ## Reuse a local run
 
@@ -57,6 +57,7 @@ python -B evidence/v5/perturb.py sem_run/images sem_run/rebuild/perturb
 | [Scale matching](MATCH_CHECK.md) and [sequential feedback](STREAM.md) | Physical spacing, date eligibility, labels and score reconstruction |
 | [Acquisition dates](DAY_EFFECTS.md) | Full and reduced source libraries, unavailable calibrations and exact date resampling |
 | [Field registration](FIELDS.md) and [texture detail](DETAIL.md) | Translation, center and ring correlations, residuals and orientation controls |
+| [Brightness decomposition](BRIGHTNESS.md) and [range repair](RANGE.md) | Separately change numerator and denominator, recompute calibrated ranks and keep all failed tests |
 | [Image stress](STABILITY_CHECK.md) | Frozen calibration, query-only changes and direction of every change in prediction |
 
 The replay helper refuses to write into the evidence tree. A clean environment here means a separate virtual environment on the same computer. It does not imply independent collection, new labels, or a cross-platform replication.

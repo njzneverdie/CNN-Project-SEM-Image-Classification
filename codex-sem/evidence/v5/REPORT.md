@@ -44,6 +44,10 @@ The result also depended on individual source days. Removing five films from 201
 
 The texture anchor flagged IDs 7, 169 and 281. A translation search at their printed relative scales found similar fine structure across all three. The pyramid anchor replaced 169 with 254, whose details aligned poorly with the other three. Five pairs crossing the time boundary also looked similar in brightness. Their median correlation in the outer area fell to 0.015 after removing local brightness. There is no verified specimen identity. All image counts remain unchanged. [Field comparison](FIELDS.md) · [Orientation control and individual examples](DETAIL.md)
 
+## A brightness correction that failed
+
+A uniform shift of −20 and +20 gray levels produced 49 changed decisions across 414 paired tests with the local score. Changing just its normalization term reproduced all 49 flips. I then tested one exploratory change. Dividing by the 95th–5th percentile range reduced the flip count to five but lost 41 of the original 44 porous hits. It flagged six films and found only three porous images. I rejected that correction. [Mechanism](BRIGHTNESS.md) · [Paired controls](RANGE.md)
+
 ## What these results support
 
 The comparison documents how the same rules behave on these acquisition days. The collection does not identify independent specimens or batches, and no day contains both categories. The case labels support image-category evaluation only. Prospective evidence would require previously unseen days with both categories, comparable acquisition conditions and specimen identifiers. A reference slide used for calibration would need to be separated from the images counted for evaluation.
