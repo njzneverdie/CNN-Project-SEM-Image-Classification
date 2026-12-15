@@ -1,0 +1,13 @@
+{
+  "cutoffs.csv": "1d9b67f3bbc1de18a1f7a52f4a9227d80f0d1da5a0bbead763978678b648f456",
+  "design.json": "7d48e20caa18a5079c23e4fe60f3ec4de9dcc052b041af22e298fe1d627e0bc6",
+  "epochs.csv": "572ba6d6146cbeb71e801eb9ef6daee67d68646e398a4cf972493507edf85d56",
+  "failures.json": "511605bf0f0f81c26ddd6d3f8e1522fcc36201af5ddbd55716315ad411a20953",
+  "folds.csv": "9d6d88da5fe5a573e184967d06a71b689d978c68bd87b8de7406fd79b81aa9f3",
+  "models.csv": "8fdf825fd9c3247eadbdedc15c36b03f62feb5197aecabbc437b4941c53f7fef",
+  "predictions.csv": "2affe772fe62ec4fb520b60bc91d2d96a04ccf573a18fc51483f6f248f770d2f",
+  "score.py": "befdb789fa6ed562b3d945bd2ce3d2404b04ffe813dc7c0f0b575788c0699c23",
+  "summary.csv": "f69b0b76bcb3ce034d16dce929fba6617bd11b7339bf2a609d7d6c06fc163f4a",
+  "tiles.csv": "25a064a9a6036d740bd04c007d3c9f6df7357d0f682542f366796185a10d2ab3",
+  "without_marked.csv": "0a1935e388dce7a3152530fb46f67b20a224de2617fc3e698b94ff1cbf2ca613"
+}
