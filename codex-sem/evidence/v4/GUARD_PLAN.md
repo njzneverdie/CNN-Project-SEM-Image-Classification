@@ -1,0 +1,14 @@
+# Follow-up to the calendar failure
+
+This is an exploratory mechanism check after seeing 53/136 calendar errors from the class-distance ratio. It cannot serve as a new blind test. Freeze the following checks before computing any new descriptors or outcomes. Keep the original 42 combinations and dated summary unchanged. No new score cutoffs or own-day references. Test the historical pairing and calendar split, with the exact roles already recorded. Count removed alarms and lost hits against the same ratio rule, including losses on the 11 and all July images. Every query stays in the denominator.
+
+A film score may be extreme relative to old calibration films without the query actually being nearer to porous references. A second concern is that CNN features may transfer poorly across dates. Use a local gray-order descriptor as an independent representation in the algorithmic sense only. Both representations use the same pixels and can fail together.
+
+- **Texture ratio** is the original ratio with pooled rank ≤0.025. Reproduce every flag.
+- **Nearer porous** additionally requires the fifth porous distance to be strictly below the fifth film distance in at least two of three rotations. The natural boundary is equality of distances.
+- **LBP ratio** substitutes one local binary pattern descriptor. On the same grayscale strip at 384×192 use eight evenly spaced neighbors on circles of radius 1, 2, 4 and 8 pixels with bilinear sampling. Encode ≥ center as one. For no more than two circular transitions assign the bit count, otherwise bin 9. Normalize each 10-bin histogram to unit mass, square root and concatenate with equal block weight. Keep fifth-neighbor distances and the 0.025 pooled rank.
+- **Agreement** requires both the original texture and LBP ratio flags. This is the only new combined candidate. Do not use disagreement to drop any test samples.
+
+The calendar trial would need ≤6 film errors while retaining at least the control's 40/71 hits to improve on both axes. The original paired study retains its existing joint criteria. No alternative pixel scales, weights, neighborhood orders, decision boundaries or combinations will be selected after scoring.
+
+[Ojala, Pietikäinen and Mäenpää](https://www.cse.msu.edu/~rossarun/BiometricsTextBook/Papers/Face/Ojala_LBP_PAMI02.pdf) motivate multiresolution uniform patterns for gray-order texture. The scale set, square-root histograms and use with these ranks are project choices. Gray ordering cannot remove changes in magnification, focus or saturation. [Mendes Júnior et al.](https://doi.org/10.1007/s10994-016-5610-8) compare distances to competing classes for open-set recognition. Here there are two known categories, fifth neighbors, no open-set training or rejection class, and a film-calibrated boundary. We do not reproduce OSNN.
