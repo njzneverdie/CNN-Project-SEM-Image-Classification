@@ -1,0 +1,9 @@
+method,rule,label,n,fold0,fold1,fold2,fold3,any,every
+raw5,m05,films,71,10,10,6,5,14,4
+raw5,m05,porous,46,30,33,26,30,33,26
+relative,p025,films,71,0,3,1,0,3,0
+relative,p025,porous,46,1,6,7,1,10,0
+texture_ridge,p025,films,71,0,1,2,0,2,0
+texture_ridge,p025,porous,46,29,24,23,20,30,20
+ratio,p025,films,71,2,0,2,2,2,0
+ratio,p025,porous,46,26,23,25,25,29,19

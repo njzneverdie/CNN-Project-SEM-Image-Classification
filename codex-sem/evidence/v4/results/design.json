@@ -1,0 +1,26 @@
+{
+  "features": {
+    "raw": "819ea7fc6606131411ae7e8f54ac69496d21748030795e31402222e21e936fa7",
+    "texture": "33755a14dbf8733b15511d1f0a3415f085f1082cd00fc762fb0037fe21f1b7c8"
+  },
+  "inputs": {
+    "results/manifest.csv": "23da75ce7c22467ba9061cbbed3c2301f62b2dfa1c429d8a42f5c56f36e39177",
+    "v2/results/design.json": "7d48e20caa18a5079c23e4fe60f3ec4de9dcc052b041af22e298fe1d627e0bc6",
+    "v2/results/links.csv": "ba70f2831eaa941703190c438fd62fb749e5e42559a143a5077b02da1c2592b1",
+    "v2/results/splits.csv": "0ddcd518aa29780e4b03e908e2c38888b72eb6dd2b609a06a0f8a3619cef21ce",
+    "v3/results/decisions.csv": "a9dffc9ac3c88813cf6ffe7f302cc4b6208733d5487c92151b7e7cfe3e14fe99",
+    "v3/results/july.csv": "755bf0a8383d0cf59fbebaaaefce62da55d6c8d4df4ecfeee50a9d7b83e6930c",
+    "v4/PROTOCOL.md": "30e13d2a7ef6ba48ee4a1e21ee716062fc10be6f4d3a4d5dda4f8f88543d5e7c",
+    "v4/study.py": "64828dd19c1a066bc78605f5d695fc687700b34bb607953f84e7c301093db239",
+    "v4/texture.py": "60dfba7ce669969527ccc521abb3b3d41b0857c58cb3071babb8931a18a83601"
+  },
+  "outputs": {
+    "banks.csv": "41ef12f2fe66544f9453468ee11dc10dbc911fa4588db2ddf303365ba4f73cef",
+    "days.csv": "18d96d9968cd8638edfe068794370c8be5596af307797eb3ed3add0017ffa4b0",
+    "decisions.csv": "d9bff92166625c5d3b17a76b8645a21b959f7343c31e8235ac8229a64787e35c",
+    "folds.csv": "e427879ea7ddd53d7c69fdf6f336736544339ab2f9e51b03eda901f3eb335f74",
+    "hard.csv": "c201ae573f0097dde46f9d7b8be5d6c6a865c7cec6654207ebcc46250cbd39ea",
+    "scores.csv": "566d71794a8719e543168891a1a5aea677fd6256fcd8885798c8959c2dcde493",
+    "summary.csv": "c3a7f44176ad31bab9ca40ec694f95123d2c74c736c1fec44daea0b882a9091c"
+  }
+}
