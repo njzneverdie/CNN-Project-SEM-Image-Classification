@@ -1,0 +1,24 @@
+{
+  "center": [
+    0.5392126532773671,
+    0.14661199203212774
+  ],
+  "epoch": 15,
+  "input_sha256": {
+    "PROTOCOL.md": "5a043fcd9fb542a141f20bca3dbeb095917851318132cbee7e8927a1647afa78",
+    "duplicates.csv": "73f2d43045b79875ca1c81569cd7349c420ce05a6367595423653124bdf571df",
+    "manifest.csv": "23da75ce7c22467ba9061cbbed3c2301f62b2dfa1c429d8a42f5c56f36e39177",
+    "requirements.txt": "ad67420209baf801716c3ebcd2789d400b91bbc13a1aa507d433dfbef57da628",
+    "run.py": "2df386191db6b4fcca55027c56bc43a95ee8b43b369460f5ef97e446f63c59cd"
+  },
+  "scale": [
+    0.12364334545204102,
+    0.044266588048607246
+  ],
+  "seed": 42,
+  "thresholds": {
+    "ae": 0.012445509249794769,
+    "baseline": 7.716498896276509
+  },
+  "weights_sha256": "17a6016cabd114538581fb1b0a16704db77f2c4d39857a46622705c4d1101377"
+}

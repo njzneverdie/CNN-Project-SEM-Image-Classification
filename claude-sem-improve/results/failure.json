@@ -1,0 +1,9 @@
+{
+ "method": "M4_patchcore",
+ "threshold": 32.87681579589844,
+ "case": {
+  "path": "Porous_Sponge/L0_96909e6a870f6ccbd5ef4938d7650663.jpg",
+  "label": "porous",
+  "s": 22.38564109802246
+ }
+}
