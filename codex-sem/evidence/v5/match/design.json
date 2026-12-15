@@ -1,0 +1,33 @@
+{
+  "features": {
+    "dark": "cf766b53e3f557f42388c2524f8006187f8d062dce467792695cb2093cd5e6e6",
+    "level2": "a015676568b447a96486b7c3bdd0a7d08504c39a2ff36fd37cd9f5dc71c75073",
+    "level4": "f3d37de6f5836e6c4e5885366233bcb5d193d34d8375d59a5a1873482fe0c7ab",
+    "local": "0fe09aa53043ae7e270c5e7ab818fd2b01c23c80cb34052467c4eb578ef7d9b9",
+    "pyramid": "89e7192b4a357d2f362ca517d7a10f63ac98be1055ec64e83dfe01463343aa33",
+    "texture": "e29a1b0f854b15d4fcaa249d2cc7d45033390832e22e23d0a0ed42acb3b20b97",
+    "thick": "913647e6992d7936dbf5a84f7eaf17cbaf6aedb9e0260ab852419da14dcbc80a"
+  },
+  "inputs": {
+    "../v4/forward/decisions.csv": "9997a9756667809d44b9e1fc9d0aa1aeba8ad019a1d70bfeb83604190526a34e",
+    "../v4/forward/roles.csv": "2408c00a80c9639a249f63bfec66a8e0bf0768d756dd829dec4be852c220c890",
+    "../v4/results/design.json": "31456f852db5033c48d6f4ba2f8806a351a5bcfb0e62baa0238d0534ed163756",
+    "FOLLOW_UP.md": "60589f88ee29eeb8e1aded277ad3f310df434f5edacea20d0a31ce14a727be75",
+    "PROTOCOL.md": "240493c260f35c933784ac36b6296d38cf552ee6cb725b078dcfdd0cad6945a3",
+    "contrast.py": "bc6970a2218797d790e393916ac574245f39663b9268840355b54f166370b6e7",
+    "evaluate.py": "9b6a889438f4d919f5c92098ec98a75cb545e63ea7a1344eed6feaf14baad80b",
+    "magnification.csv": "3f2d256babd168346456502dcfa3ca2f68619ce79c917412134179bc2448e05b",
+    "match.py": "dbf7a32b2a3bbf70119e3d757885e46ac1763fbdc3f7c1512e7a266cf216f8e8",
+    "results/design.json": "81c303256d828c1aa6921ba31d1b17cfe4d2a8b6cefc4d67fdced03a0a6bd035",
+    "zoom.py": "7325d4f270bfddd0cf0ebfb8837aa46f0c2aa6656dd91c69d99fbb59c63f0dba"
+  },
+  "outputs": {
+    "calibration.csv": "fd02a6d015b69d217a2bf8396da3bfbc49124480f1b6f120cb5860624b51ffae",
+    "components.csv": "f95acd78e35e6bb721eb78efa3ea03b60536811150b46cfbbd7483c6e6ed446d",
+    "days.csv": "9a95299bf780e5cb256b21211fcd34718c40cd11c53c5293b6bac3dd63e70ca3",
+    "decisions.csv": "5c143234e558dcc92780a31f5d6163c5ce0cd7988c30e98e19e80beff4506d7a",
+    "mismatch.csv": "2597d1590dfad551ba3268f464d433f6d7e5482b0936d99ac91bd6e047b1a180",
+    "summary.csv": "a6d87df2259770655e347c36805e22e5a31b743549fe2888880890f148738a79"
+  },
+  "partial": false
+}

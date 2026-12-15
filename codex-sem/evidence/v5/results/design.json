@@ -1,0 +1,28 @@
+{
+  "features": {
+    "dark": "cf766b53e3f557f42388c2524f8006187f8d062dce467792695cb2093cd5e6e6",
+    "local": "0fe09aa53043ae7e270c5e7ab818fd2b01c23c80cb34052467c4eb578ef7d9b9",
+    "pyramid": "89e7192b4a357d2f362ca517d7a10f63ac98be1055ec64e83dfe01463343aa33",
+    "texture": "e29a1b0f854b15d4fcaa249d2cc7d45033390832e22e23d0a0ed42acb3b20b97",
+    "thick": "913647e6992d7936dbf5a84f7eaf17cbaf6aedb9e0260ab852419da14dcbc80a"
+  },
+  "inputs": {
+    "../v4/forward/decisions.csv": "9997a9756667809d44b9e1fc9d0aa1aeba8ad019a1d70bfeb83604190526a34e",
+    "../v4/forward/roles.csv": "2408c00a80c9639a249f63bfec66a8e0bf0768d756dd829dec4be852c220c890",
+    "../v4/results/design.json": "31456f852db5033c48d6f4ba2f8806a351a5bcfb0e62baa0238d0534ed163756",
+    "PROTOCOL.md": "240493c260f35c933784ac36b6296d38cf552ee6cb725b078dcfdd0cad6945a3",
+    "contrast.py": "bc6970a2218797d790e393916ac574245f39663b9268840355b54f166370b6e7",
+    "evaluate.py": "9b6a889438f4d919f5c92098ec98a75cb545e63ea7a1344eed6feaf14baad80b",
+    "zoom.py": "7325d4f270bfddd0cf0ebfb8837aa46f0c2aa6656dd91c69d99fbb59c63f0dba"
+  },
+  "outputs": {
+    "calibration.csv": "2a9b15865794c60e7cd4f1745e83c8260390c66021672683f231bba8cc725c28",
+    "components.csv": "47d23ffec4834ea737359486b595a2a15ee875f12fc9d174dbf35b5a0504c254",
+    "days.csv": "940bd9d8588813c0e02bc90a74197cffb30139780004a5bb4944c864d3cc6d4a",
+    "decisions.csv": "80845e6899d4fd02f3fce7ff374fdfa7db997fe0e7cdc5a42508615fa3b422ee",
+    "folds.csv": "5706fc98a8f27e81b8e4500f3ae175be33fc38d638dd1468d3522f8086306f6d",
+    "roles.csv": "fea1a0aeef6915337a354470d4d75eae17a2e155b01ee434a99fb0d854a07627",
+    "summary.csv": "421de2a27bea946675fbd592e0b1581cbe05a0e414be207d6c2349a8b150dea0"
+  },
+  "partial": false
+}

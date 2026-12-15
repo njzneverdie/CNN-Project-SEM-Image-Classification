@@ -184,7 +184,12 @@ def pair_cache(meta, plans, levels):
             cache[i, j] = factor, dist
             if (j, i) in cache:
                 require(cache[j, i] == cache[i, j], ("asymmetry", i, j))
-    print("Legal directed pairs", len(cache), "reversible", sum((j, i) in cache for i, j in cache))
+    repeated = sum(len(refs) for banks in queries.values() for refs in banks)
+    reversible = sum((j, i) in cache for i, j in cache)
+    equal = sum(factor == 2 for factor, _ in cache.values())
+    above = sum(factor > 2 for factor, _ in cache.values())
+    print("Legal directed pairs", len(cache), "reversible", reversible, "with repetitions", repeated)
+    print("Unique pairs at 2x", equal, "strictly above 2x", above)
     return cache, queries
 
 
