@@ -1,0 +1,13 @@
+example,phase,label,n,absent_keys,flags
+voltage,source_fit,films,95,0,0
+voltage,source_fit,porous,50,0,50
+voltage,later,films,136,0,50
+voltage,later,porous,71,0,70
+signal,source_fit,films,95,0,0
+signal,source_fit,porous,50,0,47
+signal,later,films,136,0,23
+signal,later,porous,71,0,71
+both,source_fit,films,95,0,0
+both,source_fit,porous,50,0,50
+both,later,films,136,8,50
+both,later,porous,71,1,70

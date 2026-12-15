@@ -1,0 +1,17 @@
+unit,eht_kv,signal,source_films,source_porous,later_films,later_porous,v4_fp,v4_tp,source_dates,later_film_dates,later_porous_dates
+image,2.0,InLens,0,3,35,0,20,0,2,3,0
+image,2.0,SE2,0,47,15,70,2,69,2,3,2
+image,5.0,InLens,25,0,71,0,30,0,2,3,0
+image,5.0,SE2,0,0,3,1,0,1,0,2,1
+image,10.0,InLens,65,0,2,0,0,0,7,1,0
+image,10.0,SE2,0,0,2,0,1,0,0,1,0
+image,20.0,InLens,5,0,5,0,0,0,1,1,0
+image,20.0,SE2,0,0,3,0,0,0,0,2,0
+field,2.0,InLens,0,3,35,0,20,0,2,3,0
+field,2.0,SE2,0,46,15,68,2,67,2,3,2
+field,5.0,InLens,25,0,71,0,30,0,2,3,0
+field,5.0,SE2,0,0,3,1,0,1,0,2,1
+field,10.0,InLens,64,0,2,0,0,0,7,1,0
+field,10.0,SE2,0,0,2,0,1,0,0,1,0
+field,20.0,InLens,5,0,5,0,0,0,1,1,0
+field,20.0,SE2,0,0,3,0,0,0,0,2,0
