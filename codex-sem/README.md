@@ -1,4 +1,43 @@
-# SEM image comparison across acquisition days
+# SEM imaging across acquisition days
+
+**A distance ratio recovered 9 of 11 persistent misses. Its false-alarm rate rose from 1.73% to 38.97% when only earlier reference images were available.** I compared two image categories in [NFFA-EUROPE SEM v1.0](https://b2share.eudat.eu/records/qtq9v-ys023), testing what changes when images come from dates absent from the reference library.
+
+![SEM-04 comparison of historical folds, calendar transfer and all 11 earlier misses](evidence/v4/comparison.png)
+
+## What I measured
+
+I removed the instrument strip, held out complete acquisition dates and used the same 352 dated images across 42 scoring and calibration combinations. The original single-class control found 80/121 porous images and flagged 19/231 films. My two prespecified candidates failed to meet all criteria.
+
+An exploratory method compares the fifth-nearest film and porous references in a frozen multiscale texture representation. It requires **labels from both classes**. It found 82/121 porous images with 4/231 film errors in the original pairing. It gained 22 hits and lost 20. All four errors came from the same day. Three appear to show an overlapping field at different magnifications.
+
+## Where it breaks
+
+Fitting before 2015 and testing from 2015 onward yielded 70/71 hits and 53/136 film errors. Requiring a local texture check reduced errors to 4/136 but retained only 19/71 hits. No tested calendar rule kept false alarms below 5% while matching the control’s 40 hits. The film and porous categories share no acquisition dates. There are no defect labels or verified specimen identifiers.
+
+[Results and failure cases](evidence/v4/REPORT.md) · [中文實驗紀錄](evidence/LOG.md) · [All 42 comparisons](evidence/v4/TABLES.md) · [Paper notes](evidence/v4/PAPERS.md) · [Protocol](evidence/v4/PROTOCOL.md) · [Reproduction guide](evidence/v4/REPLAY.md)
+
+## Reproduce SEM-04
+
+From **codex-sem/**, audit the recorded results offline with Python 3.10+.
+
+```sh
+python3 -B evidence/v4/verify.py evidence/v4/results --self-test
+```
+
+For the complete run from public images, start with a fresh output path. The downloads include about 317 MB of image archives and 88 MB of model weights if absent.
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r evidence/requirements.txt
+python evidence/fetch.py sem_run/sem_dataset
+python -B evidence/v4/replay.py sem_run/sem_dataset sem_run/fourth
+```
+
+The release checks exact feature hashes on the reference platform. [Environment notes](evidence/v4/REPLAY.md) and [independent verification](evidence/v4/VERIFY.md) describe portability limits. Keep raw data, caches and environments out of Git.
+
+<details>
+<summary>Earlier rounds · SEM-03 calibration, SEM-02 date folds and SEM-01 autoencoder</summary>
 
 **A single calibration day missed all 50 porous images from 1 July 2015.** I tested whether changing the image contrast and rotating the reference films could recover them without increasing false alarms overall. The prespecified combination lost more hits on other dates than it recovered. Two exploratory alternatives improved the counts. None met the 5% pooled false-alarm target.
 
@@ -93,6 +132,8 @@ diff -rq evidence/v2/results sem_run/replay
 ```
 
 Two isolated environments on the same Apple Silicon Mac produced identical feature arrays, 13 output files and plots. Platform and font differences may affect exact replay. See [verification details](evidence/v2/VERIFY.md), [date transcription](evidence/v2/DATES.md) and the [SEM-01 reproduction steps](SEM-01.md).
+
+</details>
 
 </details>
 

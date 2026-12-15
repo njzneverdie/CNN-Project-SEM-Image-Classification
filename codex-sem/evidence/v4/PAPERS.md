@@ -50,3 +50,11 @@
 ## 哪些結果值得帶到下一次驗證
 
 [Cawley 與 Talbot 對模型選擇偏差的分析](https://jmlr.org/papers/volume11/cawley10a/cawley10a.pdf) 指出，在有限樣本上反覆挑選方法也會使效能估計偏樂觀。這批影像已參與前三輪研究。應先固定候選與誤報預算，保留所有失敗組合，把新日驗證獨立列為後續工作。最有辨識力的新增證據是同日、同成像設定下同時有兩類與可追溯試片，另隔離用於校準和評估的薄膜，才有辦法區分儀器條件與類別訊號。
+
+## 實際採用的紋理描述和類別距離比
+
+以下補記第四輪實作依據，包含看到時序失敗後才安排的檢查。主試驗與後續檢查分別見[固定規則](PROTOCOL.md)和[補充規則](GUARD_PLAN.md)。
+
+- [Cimpoi 等，Deep Filter Banks for Texture Recognition and Segmentation](https://openaccess.thecvf.com/content_cvpr_2015/papers/Cimpoi_Deep_Filter_Banks_2015_CVPR_paper.pdf) 研究如何彙整卷積特徵表示紋理。文中採 Fisher vector，本作只借用不保留位置順序的想法。把 InceptionV3 三層各通道的均值、標準差做區塊正規化，是本作自訂的低成本比較。沒有重新擬合編碼器。
+- [Mendes Júnior 等，Nearest neighbors distance ratio open-set classifier](https://doi.org/10.1007/s10994-016-5610-8) 比較與不同類別近鄰的距離。本作在已知兩類下，分別找第 5 近鄰，計算薄膜距離除以多孔距離。再與同一參考庫下的校準薄膜比較。使用多孔標籤，沒有額外的未知類別輸出。此文在補充檢查時查閱，不能作為主試驗的事前登錄。
+- [Ojala 等，Multiresolution Gray-Scale and Rotation Invariant Texture Classification with Local Binary Patterns](https://www.cse.msu.edu/~rossarun/BiometricsTextBook/Papers/Face/Ojala_LBP_PAMI02.pdf) 以鄰域灰階相對次序描述紋理。補充實驗取四種像素半徑、八鄰居，先將圓周轉折數少的圖樣依位元和分類，再比較直方圖。這不能把像素半徑轉換成固定物理距離，也不能去除所有成像條件差異。
