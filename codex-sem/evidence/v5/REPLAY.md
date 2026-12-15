@@ -55,6 +55,8 @@ python -B evidence/v5/perturb.py sem_run/images sem_run/rebuild/perturb
 | [Scale transcription](MAGNIFICATION.md) and [intensity](CONTRAST_CHECK.md) | Printed scale, pixel spacing and direct grayscale arithmetic |
 | [Image views](VIEW_CHECK.md) and [features](EMBEDDING_CHECK.md) | Tile order, pixel values, parent identity, vector pooling and reference distances |
 | [Scale matching](MATCH_CHECK.md) and [sequential feedback](STREAM.md) | Physical spacing, date eligibility, labels and score reconstruction |
+| [Acquisition dates](DAY_EFFECTS.md) | Full and reduced source libraries, unavailable calibrations and exact date resampling |
+| [Field registration](FIELDS.md) and [texture detail](DETAIL.md) | Translation, center and ring correlations, residuals and orientation controls |
 | [Image stress](STABILITY_CHECK.md) | Frozen calibration, query-only changes and direction of every change in prediction |
 
 The replay helper refuses to write into the evidence tree. A clean environment here means a separate virtual environment on the same computer. It does not imply independent collection, new labels, or a cross-platform replication.

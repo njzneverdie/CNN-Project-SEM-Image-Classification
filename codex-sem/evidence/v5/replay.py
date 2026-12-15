@@ -69,6 +69,10 @@ def replay(args):
         total += compare(HERE/name, out/name)
     run("cases.py", out, out/"cases.csv")
     total += compare(HERE/"cases.csv", out/"cases.csv")
+    run("fields.py", images, out/"fields")
+    run("detail.py", images, out/"fields", out/"detail.csv")
+    total += compare(HERE/"fields", out/"fields")
+    total += compare(HERE/"detail.csv", out/"detail.csv")
     run("figure.py", out, out/"comparison.png")
     print("Figure byte match on this platform", (out/"comparison.png").read_bytes() ==
           (HERE/"comparison.png").read_bytes(), flush=True)

@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "../results/manifest.csv": "23da75ce7c22467ba9061cbbed3c2301f62b2dfa1c429d8a42f5c56f36e39177",
+    "../v2/results/links.csv": "ba70f2831eaa941703190c438fd62fb749e5e42559a143a5077b02da1c2592b1",
+    "../v2/results/splits.csv": "0ddcd518aa29780e4b03e908e2c38888b72eb6dd2b609a06a0f8a3619cef21ce",
+    "../v3/results/july.csv": "755bf0a8383d0cf59fbebaaaefce62da55d6c8d4df4ecfeee50a9d7b83e6930c",
+    "FIELD_PLAN.md": "920993ca6adf4a8cd7db2f88561af6da0adebe29e652cf9e20d6a5fa23a78876",
+    "fields.py": "91354dd12bcd6f10b7407ecb6226350ddddcd1e0251948ec6e70e8eab45fdd2e",
+    "magnification.csv": "3f2d256babd168346456502dcfa3ca2f68619ce79c917412134179bc2448e05b",
+    "results/decisions.csv": "80845e6899d4fd02f3fce7ff374fdfa7db997fe0e7cdc5a42508615fa3b422ee"
+  },
+  "outputs": {
+    "agreement.csv": "11a478f930819d7c31b259e9bcfa781daa5541c02477bedb1f479990927da053",
+    "hard.csv": "26181a1ab711307c95facb24fc42f7effa8552d2d6d0f964c579a49c891c533a",
+    "pairs.csv": "5cfefbde3368da15d98c892facc3770888aa3125e48411011477ae3cf72dc50a",
+    "review.csv": "42c9916df8a45140255fdbd35e3e864ab105bbd60eef1479755cab9f027556c0",
+    "special.csv": "0dc95bbaa8bedfd4f84d369349be5f5fdbb69430e30d8702a43504d76fafeb39",
+    "summary.csv": "49fbd0e81dc88bca55af0e4cb17ba3cc2e4c183cfd26231b4841774ae8570cb1"
+  },
+  "rows": {
+    "agreement": 2205,
+    "hard": 11,
+    "pairs": 24239,
+    "review": 317,
+    "special": 11,
+    "summary": 7
+  }
+}

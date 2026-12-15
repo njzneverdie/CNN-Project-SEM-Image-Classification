@@ -40,6 +40,10 @@ Simulating access to complete labels after every acquisition day raised the text
 
 The result also depended on individual source days. Removing five films from 2013-11-21 raised the pyramid anchor's errors from 3 to 18. Removing 2013-12-04 left just one of its five prior-case hits. Of the 40 planned omissions across four rules, 34 were calculable and none reached both goals. The other six lacked a required calibration group or a second porous source date. [Source omissions and date mixtures](DAY_EFFECTS.md)
 
+## Do the three errors represent three independent failures?
+
+The texture anchor flagged IDs 7, 169 and 281. A translation search at their printed relative scales found similar fine structure across all three. The pyramid anchor replaced 169 with 254, whose details aligned poorly with the other three. Five pairs crossing the time boundary also looked similar in brightness. Their median correlation in the outer area fell to 0.015 after removing local brightness. There is no verified specimen identity. All image counts remain unchanged. [Field comparison](FIELDS.md) · [Orientation control and individual examples](DETAIL.md)
+
 ## What these results support
 
 The comparison documents how the same rules behave on these acquisition days. The collection does not identify independent specimens or batches, and no day contains both categories. The case labels support image-category evaluation only. Prospective evidence would require previously unseen days with both categories, comparable acquisition conditions and specimen identifiers. A reference slide used for calibration would need to be separated from the images counted for evaluation.
