@@ -1,0 +1,9 @@
+# Retrospective calendar check
+
+This extra robustness check was proposed after the four dated pairings and the undated stress results. All four laboratory folds can fit on dates later than their held-out images. In particular, July images could be compared with porous examples from August. The check asks how the same methods behave when later references are unavailable. It is neither prospective validation nor a new method-selection exercise.
+
+Use the calendar boundary 1 January 2015, separating the two earlier porous dates from the two later ones. Build references and calibrate solely on dates before the boundary. Score every dated image on or after it. The early data have 95 films on eight days and 50 porous images on two days. The later data have 136 films on six days and 71 porous images on two days. Check roles, known linked fields, calibration and strictly increasing train-to-test dates.
+
+Keep the four arms from the undated check, their exact scores and thresholds, with no refitting on target data. Make three calibration folds of early films by descending day size, assigning each whole day to the current smallest fold. Break ties by earlier date and then smaller fold number. Use the other two film folds as the bank. The two-class scores can also use both early porous days. Report all three calibration sizes, attainable rank limits, all 11 hard cases, July and August recall, errors per film day and total. Fewer than 5% allows six errors in 136. Do not apply the original 121-image success criterion to this smaller test. Do not count these reused fields as additional independent observations.
+
+Separately test the impact of linked images in *fitting* on the original offset 0. Take one minimum-hash dated representative per image group before fitting, calibrating and evaluating each of the four strategies. Compare to the already calculated evaluation-only collapse. The group membership is frozen. There is no change to the main results.
