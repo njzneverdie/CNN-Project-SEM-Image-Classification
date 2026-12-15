@@ -1,0 +1,8 @@
+# Reading the acquisition stress test
+
+The [interventions and four operating points](FOLLOW_UP.md) have already been frozen. The unaltered run has reproduced the four sets of calls. The minus-20 extraction is under way and no transformed condition has yet been scored. Add the following paired summaries for interpretation, without new methods, score thresholds or votes.
+
+- For each operating point report the number of original images with any change in label, across any of the six transformations. Count a given image once within each rule. Show all seven flags for each of the 11 historical misses. Separately report images always flagged, never flagged and sometimes flagged for all 71 porous cases, 136 films and the subset of 11.
+- Give every condition's hits and film errors, gains and losses, prior misses recovered, worst film-day rate and joint-goal indicator. An unchanged total can conceal offsetting losses and gains. List per-day flips and denominators, never pool the repeated views as new observations.
+- Record the fraction of changed pixels over the full 1,023 × 512 input field for each query separately. For intensity offsets, count pixels that would leave the 8-bit range before clipping. Relate the median and range to the observed flips descriptively. Compare against the native per-image pixel digest. Fixed negative-control rotation is an orientation test. Its changed-pixel fraction is not a noise estimate.
+- These are fixed synthetic changes applied to late queries only. Do not use test performance to recommend preprocessing, to replace the primary conclusions or to assert that unobserved acquisition conditions are safe.
