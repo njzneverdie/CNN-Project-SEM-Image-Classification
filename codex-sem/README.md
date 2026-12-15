@@ -1,5 +1,36 @@
 # SEM imaging across acquisition days
 
+**Can a method trained on earlier imaging conditions flag at least 40 of 71 porous images while misclassifying fewer than 5% of 136 films?** Neither of my two prespecified SEM-05 methods did. Using only 2013–14 references, a local darkness score found 44 images but flagged 23 films. A multiscale texture rule made just three film errors but found only 18 porous images.
+
+![Calendar comparison and daily error counts](evidence/v5/comparison.png)
+
+I compared two [NFFA-EUROPE SEM](https://b2share.eudat.eu/records/qtq9v-ys023) image categories, removing the instrument strip and holding out entire acquisition dates. A frozen InceptionV3 encoder supplied texture features. Each crop stayed with its original image. These images have category labels but lack verified specimen identifiers and defect annotations. Every date contains only one class. The same data had been examined during earlier experiments.
+
+**What went wrong?** The earlier rank assigned the same extreme score to 68 porous images and 43 films. Continuous scores separated some of them. Even with hindsight, no single threshold on the 27 fixed calendar comparisons reached 40 hits at six or fewer film errors. Simulating complete labels after each previous imaging day recovered 35/71 at 4/136 errors with the original texture anchor rule. That scenario requires timely labels. It cannot help the first day's 11 difficult cases.
+
+[Report](evidence/v5/REPORT.md) · [11 cases](evidence/v5/CASES.md) · [Calendar and paired results](evidence/v5/results/summary.csv) · [Reference-day sensitivity](evidence/v5/DAY_EFFECTS.md) · [Literature](evidence/v5/PAPERS.md) · [中文實驗紀錄](evidence/LOG.md)
+
+## Reproduce SEM-05
+
+From **codex-sem/**, audit the archived main comparison with Python 3.10+ and no downloads.
+
+```sh
+python3 -B evidence/v5/verify.py evidence/v5/results --self-test
+```
+
+To regenerate the main comparisons from JPEGs in a fresh directory, see the [replay guide](evidence/v5/REPLAY.md). The full acquisition stress test runs separately from the primary comparison.
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r evidence/requirements.txt
+python -B evidence/fetch.py sem_run/images
+python -B evidence/v5/replay.py sem_run/images sem_run/rebuild --skip-stress
+```
+
+<details>
+<summary>SEM-04 · Why low error on historical folds failed in time order</summary>
+
 **A distance ratio recovered 9 of 11 persistent misses. Its false-alarm rate rose from 1.73% to 38.97% when only earlier reference images were available.** I compared two image categories in [NFFA-EUROPE SEM v1.0](https://b2share.eudat.eu/records/qtq9v-ys023), testing what changes when images come from dates absent from the reference library.
 
 ![SEM-04 comparison of historical folds, calendar transfer and all 11 earlier misses](evidence/v4/comparison.png)
@@ -35,6 +66,8 @@ python -B evidence/v4/replay.py sem_run/sem_dataset sem_run/fourth
 ```
 
 The release checks exact feature hashes on the reference platform. [Environment notes](evidence/v4/REPLAY.md) and [independent verification](evidence/v4/VERIFY.md) describe portability limits. Keep raw data, caches and environments out of Git.
+
+</details>
 
 <details>
 <summary>Earlier rounds · SEM-03 calibration, SEM-02 date folds and SEM-01 autoencoder</summary>

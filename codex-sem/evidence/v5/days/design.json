@@ -1,0 +1,29 @@
+{
+  "features": {
+    "dark": "cf766b53e3f557f42388c2524f8006187f8d062dce467792695cb2093cd5e6e6",
+    "local": "0fe09aa53043ae7e270c5e7ab818fd2b01c23c80cb34052467c4eb578ef7d9b9",
+    "pyramid": "89e7192b4a357d2f362ca517d7a10f63ac98be1055ec64e83dfe01463343aa33",
+    "texture": "e29a1b0f854b15d4fcaa249d2cc7d45033390832e22e23d0a0ed42acb3b20b97",
+    "thick": "913647e6992d7936dbf5a84f7eaf17cbaf6aedb9e0260ab852419da14dcbc80a"
+  },
+  "inputs": {
+    "../v4/forward/decisions.csv": "9997a9756667809d44b9e1fc9d0aa1aeba8ad019a1d70bfeb83604190526a34e",
+    "../v4/forward/roles.csv": "2408c00a80c9639a249f63bfec66a8e0bf0768d756dd829dec4be852c220c890",
+    "../v4/results/design.json": "31456f852db5033c48d6f4ba2f8806a351a5bcfb0e62baa0238d0534ed163756",
+    "DAY_PLAN.md": "9e1b1a554f9169b134996e12e7036d0cbc964c80a1a50bc513bbf8bd0b5f5504",
+    "PROTOCOL.md": "240493c260f35c933784ac36b6296d38cf552ee6cb725b078dcfdd0cad6945a3",
+    "contrast.csv": "c42416d61920d782a4b2e10033fa2c877328f8149cb9c388791446309c55cc90",
+    "contrast.py": "bc6970a2218797d790e393916ac574245f39663b9268840355b54f166370b6e7",
+    "day_effects.py": "fc3c3fdaa1caf643bc2da6602e9ff4b13d8c77ae7afc17d87e32ff13d68ae1f6",
+    "evaluate.py": "9b6a889438f4d919f5c92098ec98a75cb545e63ea7a1344eed6feaf14baad80b",
+    "zoom.py": "7325d4f270bfddd0cf0ebfb8837aa46f0c2aa6656dd91c69d99fbb59c63f0dba"
+  },
+  "main_design": "81c303256d828c1aa6921ba31d1b17cfe4d2a8b6cefc4d67fdced03a0a6bd035",
+  "outputs": {
+    "cases.csv": "67b16528a29cecd5be6054a81123a176cc058002f3e1de1e7c4ed4976fc61ed0",
+    "changes.csv": "41a5f2691c182b5ab49072bcbd6d9fb1c25d3683ac924d4899427981a434225e",
+    "omissions.csv": "3d7e3fb5f56c1966cae2ee29862499018e0d6677d95e32cbba06fe998b4b2350",
+    "redistribution.csv": "11e7e9de1cbfebdbf269e8f2bb4e65bebfe349d0ac37c1ed5ebd1a6eac3452e0"
+  },
+  "partial": false
+}
