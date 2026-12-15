@@ -1,0 +1,5 @@
+# Additional exploratory check after dated results
+
+After reading the 42 strategies on dated images and before scoring undated images, add exactly one secondary row to the [stress plan](STRESS_PLAN.md). The texture class-distance ratio with pooled rank ≤0.025 was the only method that met all joint criteria under each of the four date pairings. Use this same rule unchanged for the 117 undated representatives alongside the three planned comparisons. The undated comparison does not select a winner or change a threshold. The ratio's selection is retrospective and the primary study keeps its original two candidates.
+
+Also describe why ratio decisions changed. On dated images give all 11 cases, their pooled ranks and whether they persist under other date pairings. Report flagged film concentration, losses on the other porous dates and decisions for the earlier named failure. Summarize effects of counting each known field once at evaluation. This last check leaves fitting fixed and cannot remove training multiplicity.
