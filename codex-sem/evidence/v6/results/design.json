@@ -1,0 +1,61 @@
+{
+  "inputs": {
+    "../results/manifest.csv": "23da75ce7c22467ba9061cbbed3c2301f62b2dfa1c429d8a42f5c56f36e39177",
+    "../v2/results/links.csv": "ba70f2831eaa941703190c438fd62fb749e5e42559a143a5077b02da1c2592b1",
+    "../v2/results/splits.csv": "0ddcd518aa29780e4b03e908e2c38888b72eb6dd2b609a06a0f8a3619cef21ce",
+    "../v3/results/july.csv": "755bf0a8383d0cf59fbebaaaefce62da55d6c8d4df4ecfeee50a9d7b83e6930c",
+    "../v4/forward.py": "4ca84afbddec140f439937cbaa9e2082cd3ab9fd978d00de6777c4950780e481",
+    "../v4/forward/roles.csv": "2408c00a80c9639a249f63bfec66a8e0bf0768d756dd829dec4be852c220c890",
+    "../v4/study.py": "64828dd19c1a066bc78605f5d695fc687700b34bb607953f84e7c301093db239",
+    "../v5/evaluate.py": "9b6a889438f4d919f5c92098ec98a75cb545e63ea7a1344eed6feaf14baad80b",
+    "../v5/results/decisions.csv": "80845e6899d4fd02f3fce7ff374fdfa7db997fe0e7cdc5a42508615fa3b422ee",
+    "../v5/results/design.json": "81c303256d828c1aa6921ba31d1b17cfe4d2a8b6cefc4d67fdced03a0a6bd035",
+    "../v5/zoom.py": "7325d4f270bfddd0cf0ebfb8837aa46f0c2aa6656dd91c69d99fbb59c63f0dba",
+    "PROTOCOL.md": "dfaa3d72adc9e5e06b3527416f6139f821bd223a8ffd1988b49d9a86a699e727",
+    "compare.py": "c9832a1510765a23afaac45da69e4592859fff079f013a1c53834ad459ba6d7b"
+  },
+  "outputs": {
+    "calibration.csv": "9ccadb625a4a8ae46c1562cdae235a0e84b8ff4ac4f3d02aa925ad4c286b5f53",
+    "components.csv": "e8b667d8d8e7a8ea597d5375c56cd3e75895a1f85572ffbcf7ff3cf32350f692",
+    "days.csv": "e980b93c97a714b4f086210ad90b44bdf41a427d6cc271a6275b2f45c41bdc9a",
+    "decisions.csv": "663d7429d3e06f9d5051d8d44be04ab386242fd06cf3b3678fa5aea37a2c7630",
+    "roc.csv": "a5330458c56b5f5bfc6c83a7346b59ed01008cca05fb5ce8c64e839b69afa7d3",
+    "summary.csv": "a7a473444bc9bad7669c542bd950fa77261c0e7cffc43cad7d9052d07d0f072b"
+  },
+  "primary": "tile_quartile",
+  "tiles": {
+    "level4-000.npz": "7ce7a91851d7f6f5a141531a9af3b7de05322d2c00deb3f764ad955c3c9719cc",
+    "level4-012.npz": "d69e8f32592ffb2ea7cfd7c8b1a67d4fb0da9c81214f91d009387b9cc6c9d930",
+    "level4-024.npz": "c229b3470dd2014b1442928ea85f73b60d171d0d62d4aac57c3fa8f6dd828d60",
+    "level4-036.npz": "ab7a19fad5b707cdf5e0128093ada19498b877bcf1704d248afa3ceea2b0ed8b",
+    "level4-048.npz": "56df018d4a78a2b7e232b97d3f4bf73a3d5f0e8736d1d8841942aa45b9d0de5c",
+    "level4-060.npz": "9aa200b27bdb302c55fbb49e9f0309fc9ce4fb0b2bcce0900a5034a5cfdd9692",
+    "level4-072.npz": "96ac804bc46ca3818a39975f61a84516814261bcaf52c79f49e5b10e93bb379c",
+    "level4-084.npz": "2305a2a6f9a21840559e89fe67eb593d572580d38d626ece5565c9cc662071e7",
+    "level4-096.npz": "fcce4531888c937a3b921d7ec01909404bd394f9600189c71e55e403cfa7c91c",
+    "level4-108.npz": "5eb0612a8d5b8e32deb02e2c50dbcaf886cd9e5ebd52a5dce6afbb4cbf18acca",
+    "level4-120.npz": "657810389a4a80002e1fb56f90335748ef6071c9a021a6e05456804f74f99ffb",
+    "level4-132.npz": "125d73aa4afd8e6a866342a048b516b9f78896d89e06e6b3375343278a69a09d",
+    "level4-144.npz": "482019765389d7a469d563bca1104f8d4be267e15ed2a801176b931ce1defded",
+    "level4-156.npz": "23494b78049e7da03a5b283089250101fe038312df388d27b4668527fe29f22a",
+    "level4-168.npz": "bb53d80812eccae2847c3adf44da77a32c8fdd6151eb07582119674dde465c92",
+    "level4-180.npz": "19ef5b5e01ac78ae55985148905bac1bae4d9c8336f41a06ec1ab166657a0c34",
+    "level4-192.npz": "6a6059236935a57c9f59eaf82efd4fa3480c20819e2f1b3a4d75b6a335de33d4",
+    "level4-204.npz": "0ee6d34184891711ca064606a09cbcd92d07906cb29f110b141a2de913afbc54",
+    "level4-216.npz": "0e48a4776ce8ac8ddd572377df5846199ee8fb9d4130d8fc791f66687b045a30",
+    "level4-228.npz": "eb96938b8b1228ec567b45a1cebc5ca819cf2b3a2934a4d035ed12cd31ec7ee9",
+    "level4-240.npz": "9f44e04a311201a91f33f2bac7ad395ded70882750778f1916a11ae97d5d2161",
+    "level4-252.npz": "7fde91d70ccdeb75b85ab53db82a88916276985621a596b6896909dd79abf561",
+    "level4-264.npz": "47bd38fbe96993abef18e3bf852fd9b84bc7eacf0b1ecbe3d5bd90492005bd42",
+    "level4-276.npz": "20559f658bf38aa192448f974de923116769e51dfae8fa49b71fa88f6735e6a1",
+    "level4-288.npz": "28c65825cb54f82442f8145ff1a4586391b2f3f71fdb2f96641a232052928a27",
+    "level4-300.npz": "b359c010a3f49cb8eacb25a6bcbd81c0cffddaaa852cb009eaae8930f3151cee",
+    "level4-312.npz": "590ae9576f67f149bbc1c8cd7d7c1bc98ba7ff2a93c3183ec02b904a12d2f66c",
+    "level4-324.npz": "ed43c0aecfa23db8510e23c43cbb6cf361e77b43f82732a6fc886c9db3da2b29",
+    "level4-336.npz": "6b2c4f3004a5ba72be38a639adeb7191704fc704c81353241abb53e9088a8ad2",
+    "level4-348.npz": "59a3fd577976575f7a7adab9b2029ef83a81f7660ea802962e37c8d9859e0536"
+  },
+  "unavailable": [
+    "2013-09-30"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "inputs": {
+    "../results/manifest.csv": "23da75ce7c22467ba9061cbbed3c2301f62b2dfa1c429d8a42f5c56f36e39177",
+    "../v2/results/links.csv": "ba70f2831eaa941703190c438fd62fb749e5e42559a143a5077b02da1c2592b1",
+    "../v2/results/splits.csv": "0ddcd518aa29780e4b03e908e2c38888b72eb6dd2b609a06a0f8a3619cef21ce",
+    "../v3/results/july.csv": "755bf0a8383d0cf59fbebaaaefce62da55d6c8d4df4ecfeee50a9d7b83e6930c",
+    "../v4/forward.py": "4ca84afbddec140f439937cbaa9e2082cd3ab9fd978d00de6777c4950780e481",
+    "../v4/forward/roles.csv": "2408c00a80c9639a249f63bfec66a8e0bf0768d756dd829dec4be852c220c890",
+    "../v4/study.py": "64828dd19c1a066bc78605f5d695fc687700b34bb607953f84e7c301093db239",
+    "../v5/evaluate.py": "9b6a889438f4d919f5c92098ec98a75cb545e63ea7a1344eed6feaf14baad80b",
+    "../v5/results/decisions.csv": "80845e6899d4fd02f3fce7ff374fdfa7db997fe0e7cdc5a42508615fa3b422ee",
+    "../v5/results/design.json": "81c303256d828c1aa6921ba31d1b17cfe4d2a8b6cefc4d67fdced03a0a6bd035",
+    "../v5/zoom.py": "7325d4f270bfddd0cf0ebfb8837aa46f0c2aa6656dd91c69d99fbb59c63f0dba",
+    "PROTOCOL.md": "dfaa3d72adc9e5e06b3527416f6139f821bd223a8ffd1988b49d9a86a699e727",
+    "TAIL_PLAN.md": "4f1c13c704a36ee0ff52dd1a3879c92b65bc5766615cfc86c31c450c219abb7b",
+    "compare.py": "c9832a1510765a23afaac45da69e4592859fff079f013a1c53834ad459ba6d7b",
+    "tail.py": "08a5db9e8b2b875710b6f625adf54b7b7a952a44924309f829dcf135d99f3853"
+  },
+  "outputs": {
+    "calibration.csv": "59b3ac3408e8f4d725fbd3471d780e94f36d5806f0724ba0b1a72bb48761dd11",
+    "components.csv": "8d2de0f4db5f01a4925e54752df4c922473ca688af331cb25ca062633a4b4c2a",
+    "days.csv": "8008c18f2678a807d7e494b20434672a016f22a95b815741e2e54c8cd93d49d7",
+    "decisions.csv": "733a1fa40c77e4e411233df0aaae37d34a0554ab0318a0c64f85aa749d745c27",
+    "fits.csv": "3d4c12fa4d3a1ffe055866903829f9917ee68cbe998db09e3428463929a16ad8",
+    "roc.csv": "a6b7441ad834101868a56b678f4d286aeee8a2814ae1f47128d273126361240e",
+    "summary.csv": "d809b6882f2218d882e63ed4e9435e10e071874d6e134fe23c34c25e3be6475a",
+    "weights.csv": "b8c0da2dfbf75f627ba605d17d4ad03465263d1f89a5e091aba2e607e5d51519"
+  },
+  "primary": "upper_tail",
+  "tiles": {},
+  "unavailable": [
+    "2013-09-30"
+  ]
+}
