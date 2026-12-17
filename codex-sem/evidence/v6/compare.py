@@ -39,7 +39,7 @@ def unit(x):
     return x / lengths
 
 
-def load_data(base, zoom):
+def load_data(base, zoom, supplemental):
     require(digest(HERE/"PROTOCOL.md") == LOCK, "Unrecognized protocol")
     source = HERE.parent/"v5"
     meta, features, july, hard, design = inputs(base, source/"contrast.csv", zoom/"features.npz")
@@ -53,6 +53,8 @@ def load_data(base, zoom):
         x = np.full((len(raw),right-left), np.nan)
         x[ids] = unit(raw[ids,left:right])
         features[name] = x
+    if supplemental:
+        return meta, features, july, hard, ids, None, {}
     tiles = np.empty((len(ids),16,6208), dtype=np.float64)
     locks = {}
     for start in range(0,len(ids),12):
@@ -143,13 +145,16 @@ def roc(scores, positive):
     return curve,auc/(npos*nneg),partial/(npos*nneg*.05),ceiling
 
 
-def study(base,zoom,out):
+def study(base,zoom,out,supplemental=False):
+    if supplemental:
+        import tail
+        tail.self_test()
     require(not out.exists(),"Provide a new output directory")
-    meta,x,july,hard,ids,tiles,tile_locks = load_data(base,zoom)
+    meta,x,july,hard,ids,tiles,tile_locks = load_data(base,zoom,supplemental)
     folds = list(early_late(meta))
     test = folds[0][-1]
     history = np.setdiff1d(ids,test)
-    tile = tile_bank(ids,tiles,history)
+    tile = None if supplemental else tile_bank(ids,tiles,history)
     del tiles
     positives = {i for i in test if meta[i]["label"]=="porous"}
     negatives = set(test)-positives
@@ -164,7 +169,7 @@ def study(base,zoom,out):
     tables = defaultdict(list)
     skipped = []
     for omitted in ["none"]+omissions:
-        methods = METHODS if omitted=="none" else REDUCED
+        methods = tail.METHODS if supplemental else (METHODS if omitted=="none" else REDUCED)
         if any(all(meta[i]["date"]==omitted for i in cal) for _,_,_,cal,_ in folds):
             skipped.append(omitted)
             continue
@@ -172,13 +177,18 @@ def study(base,zoom,out):
         for c,f,p,cal,t in folds:
             np.testing.assert_array_equal(t,test)
             f,cal = (np.array([i for i in group if meta[i]["date"]!=omitted]) for group in (f,cal))
-            scores = score(meta,x,tile,f,p,np.r_[cal,test],methods)
+            def calculate(pos, queries, excluded):
+                if supplemental:
+                    k = dict(omitted=omitted,cal=c,excluded=excluded)
+                    return tail.fit(meta,x["texture"],f,pos,queries,k,tables)
+                return score(meta,x,tile,f,pos,queries,methods)
+            scores = calculate(p,np.r_[cal,test],"none")
             positive_scores = {m:np.empty(len(p)) for m in methods}
             day_masks = [np.array([meta[i]["date"]==d for i in p])
                          for d in sorted({meta[i]["date"] for i in p})]
             require(len(day_masks)==2,"Both positive source days needed")
             for mask in day_masks:
-                held = score(meta,x,tile,f,p[~mask],p[mask],methods)
+                held = calculate(p[~mask],p[mask],meta[p[mask][0]]["date"])
                 for m in methods:
                     positive_scores[m][mask] = held[m]
             for m in methods:
@@ -221,19 +231,27 @@ def study(base,zoom,out):
                  new_fp=len(added&negatives),removed_fp=len(removed&negatives),worst_fpr=max(rates),
                  day_fpr=float(np.mean(rates)),auc=auc,pauc=pauc,ceiling=ceiling,all_days=int(max(rates)<.05),
                  success=int(tp>=40 and fp<=6)))
-    require(skipped==["2013-09-30"] and len(tables["summary"])==24,"Source omissions")
+    require(skipped==["2013-09-30"] and len(tables["summary"])==(16 if supplemental else 24),"Source omissions")
     out.mkdir(parents=True,exist_ok=False)
     for name,rows in tables.items():
         save(out/(name+".csv"),rows)
     names = ["PROTOCOL.md","compare.py","../v4/study.py","../v4/forward.py","../v4/forward/roles.csv",
              "../v5/zoom.py","../v5/evaluate.py","../v5/results/design.json","../v5/results/decisions.csv",
              "../v3/results/july.csv","../results/manifest.csv","../v2/results/splits.csv","../v2/results/links.csv"]
+    if supplemental:
+        names.extend(["TAIL_PLAN.md","tail.py"])
     design = dict(inputs={name:digest(HERE/name) for name in names},tiles=tile_locks,
                   outputs={file.name:digest(file) for file in sorted(out.glob("*.csv"))},
-                  unavailable=skipped,primary="tile_quartile")
+                  unavailable=skipped,primary="upper_tail" if supplemental else "tile_quartile")
     (out/"design.json").write_text(json.dumps(design,indent=2,sort_keys=True)+"\n")
     print("Saved", {k:len(v) for k,v in tables.items()})
 
 
 if __name__=="__main__":
-    study(*map(Path,sys.argv[1:]))
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    for arg in ("base","zoom","output"):
+        parser.add_argument(arg,type=Path)
+    parser.add_argument("--tail",action="store_true")
+    args = parser.parse_args()
+    study(args.base,args.zoom,args.output,args.tail)
