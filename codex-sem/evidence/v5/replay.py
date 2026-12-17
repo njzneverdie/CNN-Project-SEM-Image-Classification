@@ -89,13 +89,14 @@ def replay(args):
         run("check_views.py", images, "--cache", cache, "--require-complete")
         run("stability.py", base, pyramid, results, cache, out/"stability")
         run("check_stability.py", base, pyramid, results, cache, out/"stability", "--require-complete")
+        run("audit_stress.py", out/"stability", "--self-test")
         total += compare(HERE/"stability", out/"stability")
         run("check_range.py", images, out/"range", "--stress", out/"stability")
         run("brightness.py", images, out/"stability", out/"brightness.csv")
         total += compare(HERE/"brightness.csv", out/"brightness.csv")
         run("stress_tables.py", out/"stability", out/"pixels.csv", out/"STRESS_TABLES.md")
         total += compare(HERE/"STRESS_TABLES.md", out/"STRESS_TABLES.md")
-    print("Matched", total, "numerical exports.", "Neural network stress passes omitted." if args.skip_stress else "Full run.")
+    print("Matched", total, "exports.", "Neural network stress passes omitted." if args.skip_stress else "Full run.")
 
 
 if __name__ == "__main__":

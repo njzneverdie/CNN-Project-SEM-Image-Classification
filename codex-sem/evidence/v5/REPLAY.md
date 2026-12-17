@@ -1,6 +1,6 @@
 # Reproduce SEM-05
 
-**Core release.** The fixed comparisons and day checks are complete. Use `--skip-stress` for this checkpoint. The seven-condition perturbation run is in progress. Its tables will be verified separately.
+The full replay includes the original field and six deterministic query transformations. See the [paired results](STRESS_TABLES.md) and [offline stress audit](STRESS_AUDIT.md).
 
 Run from the **codex-sem** folder. The [protocol](PROTOCOL.md) defines two primary comparisons. [Scale, time and image perturbations](FOLLOW_UP.md) and [day sensitivity](DAY_PLAN.md) are exploratory. Keep all raw images, archives, feature vectors and environments outside version control.
 
@@ -10,6 +10,7 @@ Python 3.10+ is enough for the main table check. No network or image files are n
 
 ```sh
 python3 -B evidence/v5/verify.py evidence/v5/results --self-test
+python3 -B -I -S evidence/v5/audit_stress.py evidence/v5/stability --self-test
 ```
 
 This checks image roles, ranks, thresholds, confusion counts, dates, ties, the 11 prior misses, the old control and the release fingerprints. It starts from archived scores. It cannot independently prove how the images were encoded. See [full validation scope](VERIFY.md).
@@ -23,7 +24,7 @@ python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r evidence/requirements.txt
 python -B evidence/fetch.py sem_run/images
-python -B evidence/v5/replay.py sem_run/images sem_run/rebuild --skip-stress
+python -B evidence/v5/replay.py sem_run/images sem_run/rebuild
 ```
 
 The runner starts with the frozen second-round and fourth-round encoders. It verifies all 472 JPEG entries and uses the 352 dated images for these comparisons. Its scale audit uses the fixed glyph dictionary from manual transcription. It does not independently infer unreadable instrument settings. No learned parameters are refit on later dates. The runner checks the numerical exports byte for byte. The plot may use a different system font. Exact feature hashes detect platform drift and can fail with a different CPU, library build or floating-point path. Do not remove a failed check to obtain a matching report.
@@ -61,3 +62,11 @@ python -B evidence/v5/perturb.py sem_run/images sem_run/rebuild/perturb
 | [Image stress](STABILITY_CHECK.md) | Frozen calibration, query-only changes and direction of every change in prediction |
 
 The replay helper refuses to write into the evidence tree. A clean environment here means a separate virtual environment on the same computer. It does not imply independent collection, new labels, or a cross-platform replication.
+
+## Repeat the short final batch from JPEGs
+
+This optional check re-encodes the last three parent IDs in manifest order under all seven conditions using the original batch layout. It tests the short batch at the end of every condition and compares arrays and their fingerprints exactly. It samples 441 of 30,429 views. The same encoder is reused.
+
+```sh
+python -B evidence/v5/recheck_last_batch.py sem_run/images sem_run/rebuild/perturb
+```

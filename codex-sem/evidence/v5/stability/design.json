@@ -1,0 +1,24 @@
+{
+  "conditions": [
+    "identity",
+    "minus20",
+    "plus20",
+    "gamma08",
+    "gamma125",
+    "blur",
+    "rotate180"
+  ],
+  "outputs": {
+    "components.csv": "b7cff6f2309c68529f46b29d4f5fa27f163d622ec80b346dce04c9595541d8fe",
+    "days.csv": "63bc774bae05f546018f5592eb7dc00ab0d6a47a7eae32822a364c57a7b495e6",
+    "decisions.csv": "40623c41c3df7d5aeee20bf57900f477bd0e5d1710adc4f24708912bea80690e",
+    "stability.csv": "5f7ebc55a66407f531d6367a6a3847b3ea09f061103a42987568cbd4750dab48",
+    "summary.csv": "ae89cd17f57671e045a630e036eb47b6271680f3cd79985e7cbcbb50b6695cfd"
+  },
+  "source": {
+    "FOLLOW_UP.md": "60589f88ee29eeb8e1aded277ad3f310df434f5edacea20d0a31ce14a727be75",
+    "perturb.py": "aa451754f2e1568e59fd300099d7a47048e192e0264a98edcf0ecf0ec6e0e49b",
+    "stability.py": "51f9942c12a138743b94b4920bce2e84fa76986deb9b41aeac05ed99701704e1"
+  },
+  "study": "81c303256d828c1aa6921ba31d1b17cfe4d2a8b6cefc4d67fdced03a0a6bd035"
+}

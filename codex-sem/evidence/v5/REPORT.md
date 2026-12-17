@@ -48,6 +48,24 @@ The texture anchor flagged IDs 7, 169 and 281. A translation search at their pri
 
 A uniform shift of −20 and +20 gray levels produced 49 changed decisions across 414 paired tests with the local score. Changing just its normalization term reproduced all 49 flips. I then tested one exploratory change. Dividing by the 95th–5th percentile range reduced the flip count to five but lost 41 of the original 44 porous hits. It flagged six films and found only three porous images. I rejected that correction. [Mechanism](BRIGHTNESS.md) · [Paired controls](RANGE.md)
 
+## What happens when the image changes?
+
+I kept all reference images and cutoffs fixed and changed only the 207 later queries. The four rules gave the original 828 decisions on the unmodified control. Across the other six conditions, at least one decision changed for 24 originals with the texture rank, 54 with local darkness, 20 with the texture anchor and 18 with the pyramid anchor. None of the 28 condition–rule pairs met both count limits.
+
+| Query image | Texture anchor, hits / film errors | Pyramid anchor, hits / film errors | Pyramid hits on the prior 11 |
+|---|---:|---:|---:|
+| Unchanged | 26 / 3 | 18 / 3 | 5 |
+| −20 gray levels | 25 / 3 | 16 / 4 | 5 |
+| +20 gray levels | 28 / 2 | 20 / 3 | 5 |
+| Gamma 0.8 | 26 / 3 | 18 / 3 | 5 |
+| Gamma 1.25 | 26 / 3 | 18 / 4 | 4 |
+| Gaussian blur, radius 1.5 px | 25 / 3 | 8 / 3 | 0 |
+| Rotate 180° | 21 / 3 | 16 / 6 | 2 |
+
+Blur cost the pyramid 11 hits and gained one, losing all five previously recovered cases including ID 389. One film error disappeared and another appeared. With rotation, the native anchor lost ten hits, gained five and exchanged one film error for another. Both examples illustrate how unchanged error counts conceal different decisions. These manipulations measure sensitivity on existing images. They do not establish how an actual instrument will shift. I kept the original input for the [next round](../v6/PROTOCOL.md).
+
+[Every paired count and case](STRESS_TABLES.md) · [Daily flips](stability/days.csv) · [Offline verification](STRESS_AUDIT.md)
+
 ## What these results support
 
 The comparison documents how the same rules behave on these acquisition days. The collection does not identify independent specimens or batches, and no day contains both categories. The case labels support image-category evaluation only. Prospective evidence would require previously unseen days with both categories, comparable acquisition conditions and specimen identifiers. A reference slide used for calibration would need to be separated from the images counted for evaluation.
