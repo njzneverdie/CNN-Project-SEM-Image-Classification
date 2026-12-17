@@ -1,5 +1,28 @@
 # SEM imaging across acquisition days
 
+**Can we flag at least 40 of 71 porous images with at most six false alarms among 136 film images?** None of the twelve SEM-06 comparisons met both limits. A centered texture control improved recall from 26/71 to 31/71 with the same three film errors (2.21%). On the worst day it flagged 1/17 films (5.88%).
+
+![Twelve methods under a six-error limit](evidence/v6/comparison.png)
+
+I compared two [NFFA-EUROPE SEM](https://b2share.eudat.eu/records/qtq9v-ys023) image categories using 2013–14 reference and calibration dates. I removed the instrument strip, extracted frozen InceptionV3 features and kept every crop with its parent. All 207 later images had appeared in earlier experiments. These results describe image categories on those dates. There are no defect annotations or verified specimen identifiers. No date contains both classes.
+
+**Failure case.** My prespecified method required support from four of 16 tiles. It found eight of 11 historical misses, yet lost 21 baseline hits and added only 14. The net result was 19 hits and two false alarms, both on the same day. Every method missed porous image 315. The [seven-condition stress test](evidence/v5/STRESS_TABLES.md) also showed how blur erased all five hard cases previously recovered by the pyramid rule.
+
+[中文報告與失敗案例](evidence/v6/REPORT.md) · [All comparisons](evidence/v6/TABLES.md) · [Literature](evidence/v6/PAPERS.md) · [Protocol](evidence/v6/PROTOCOL.md) · [Training comparison](evidence/v6/TAIL_PLAN.md) · [實驗紀錄](evidence/LOG.md)
+
+## Verify the published results
+
+Use Python 3.10+ from **codex-sem/**. These commands use the standard library and require no downloads. The [SEM-06 replay guide](evidence/v6/REPLAY.md) and [SEM-05 guide](evidence/v5/REPLAY.md) cover the full rebuild from public images, environments and verification limits.
+
+```sh
+python3 -B -I -S evidence/v5/audit_stress.py evidence/v5/stability --self-test
+python3 -B -I -S evidence/v6/verify.py evidence/v6/results --self-test
+python3 -B -I -S evidence/v6/verify.py evidence/v6/tail --tail --self-test
+```
+
+<details>
+<summary>SEM-05 · Scale, chronological updates and acquisition stress tests</summary>
+
 **Can a method trained on earlier imaging conditions flag at least 40 of 71 porous images while misclassifying fewer than 5% of 136 films?** Neither of my two prespecified SEM-05 methods did. Using only 2013–14 references, a local darkness score found 44 images but flagged 23 films. A multiscale texture rule made just three film errors but found only 18 porous images.
 
 ![Calendar comparison and daily error counts](evidence/v5/comparison.png)
@@ -25,8 +48,10 @@ python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r evidence/requirements.txt
 python -B evidence/fetch.py sem_run/images
-python -B evidence/v5/replay.py sem_run/images sem_run/rebuild --skip-stress
+python -B evidence/v5/replay.py sem_run/images sem_run/rebuild
 ```
+
+</details>
 
 <details>
 <summary>SEM-04 · Why low error on historical folds failed in time order</summary>
